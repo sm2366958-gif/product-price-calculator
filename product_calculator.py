@@ -62,5 +62,5 @@ for prod in range(int(how_many_P)):
     plus_T_D = price_dis + price_tax
     op = plus_T_D + (weight * 5)
     orginal_price = f"{op:.2f}"
-    print(f"""Product: {name_prod}\nPrice: ${price}\nTax: {taxx}%\nDiscount: {discount}%\nWeight: {weight}Kg\nYou should pay: {orginal_price}\n\n""")
+    print(f"""Product: {name_prod}\nPrice: ${price}\nTax: {taxx}%\nDiscount: {discount}%\nWeight: {weight}Kg\nYou should pay: ${orginal_price}\n\n""")
     
